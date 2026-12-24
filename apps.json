@@ -17,17 +17,27 @@
     "iconUri": "https://raw.githubusercontent.com/page437/webos-webradio/main/app/largeIcon.png",
     "sourceUrl": "https://github.com/page437/webos-webradio",
     "rootRequired": false,
-    "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.6.0/io.github.page437.webradio_1.6.0_all.ipk"
+    "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.6.1/io.github.page437.webradio_1.6.1_all.ipk"
+  },
+  {
+    "id": "io.github.page437.luma",
+    "title": "Luma Apps",
+    "description": "Startbildschirm mit allen Apps als Kacheln. In Systemtools einschalten für einen sehr schnellen Start.",
+    "details": "descriptions/luma.html",
+    "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.0.1/app-icon-large.png",
+    "sourceUrl": "https://github.com/page437/lg-luma",
+    "rootRequired": true,
+    "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.0.1/io.github.page437.luma_1.0.1_arm.ipk"
   },
   {
     "id": "io.github.page437.neustart",
-    "title": "Neustart",
-    "description": "Zeigt, ob der Fernseher normal oder abgesichert gestartet ist, und startet ihn neu. Braucht Root.",
-    "details": "descriptions/neustart.html",
-    "iconUri": "https://raw.githubusercontent.com/page437/webos-neustart/main/app/largeIcon.png",
-    "sourceUrl": "https://github.com/page437/webos-neustart",
+    "title": "Systemtools",
+    "description": "Kaltstart, schneller Startbildschirm Luma, Start-App und alle Infos zum Fernseher. Braucht Root.",
+    "details": "descriptions/systemtools.html",
+    "iconUri": "https://raw.githubusercontent.com/page437/webos-systemtools/main/app/largeIcon.png",
+    "sourceUrl": "https://github.com/page437/webos-systemtools",
     "rootRequired": true,
-    "ipkUrl": "https://github.com/page437/webos-neustart/releases/download/v1.2.0/io.github.page437.neustart_1.2.0_all.ipk"
+    "ipkUrl": "https://github.com/page437/webos-systemtools/releases/download/v1.3.0/io.github.page437.neustart_1.3.0_all.ipk"
   },
   {
     "id": "youtube.leanback.v4",

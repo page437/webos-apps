@@ -30,40 +30,62 @@
       "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/webradio.html",
       "manifest": {
         "id": "io.github.page437.webradio",
-        "version": "1.6.0",
+        "version": "1.6.1",
         "type": "web",
         "title": "Webradio",
         "appDescription": "Internetradio mit Genres, Suche, Favoriten und Zufallssender. Läuft auch mit ausgeschaltetem Bildschirm.",
         "iconUri": "https://raw.githubusercontent.com/page437/webos-webradio/main/app/largeIcon.png",
         "sourceUrl": "https://github.com/page437/webos-webradio",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.6.0/io.github.page437.webradio_1.6.0_all.ipk",
+        "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.6.1/io.github.page437.webradio_1.6.1_all.ipk",
         "ipkHash": {
-          "sha256": "d6e9bf247728a594d1ab9ec36a3f70107f791029921554169eb0020f8b59795a"
+          "sha256": "5d55755311b9154bd7d4fa3aeca1299147a707cd8befec530ce2899399a23013"
         },
-        "ipkSize": 24594
+        "ipkSize": 24628
+      }
+    },
+    {
+      "id": "io.github.page437.luma",
+      "title": "Luma Apps",
+      "shortDescription": "Startbildschirm mit allen Apps als Kacheln. In Systemtools einschalten für einen sehr schnellen Start.",
+      "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.0.1/app-icon-large.png",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/luma.html",
+      "manifest": {
+        "id": "io.github.page437.luma",
+        "version": "1.0.1",
+        "type": "native",
+        "title": "Luma Apps",
+        "appDescription": "Startbildschirm mit allen Apps als Kacheln. In Systemtools einschalten für einen sehr schnellen Start.",
+        "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.0.1/app-icon-large.png",
+        "sourceUrl": "https://github.com/page437/lg-luma",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.0.1/io.github.page437.luma_1.0.1_arm.ipk",
+        "ipkHash": {
+          "sha256": "349b81eb61e2b21e8d972097e84956588076ff5c1388a4b9a02c38ea9152b1d5"
+        },
+        "ipkSize": 20714738
       }
     },
     {
       "id": "io.github.page437.neustart",
-      "title": "Neustart",
-      "shortDescription": "Zeigt, ob der Fernseher normal oder abgesichert gestartet ist, und startet ihn neu. Braucht Root.",
-      "iconUri": "https://raw.githubusercontent.com/page437/webos-neustart/main/app/largeIcon.png",
-      "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/neustart.html",
+      "title": "Systemtools",
+      "shortDescription": "Kaltstart, schneller Startbildschirm Luma, Start-App und alle Infos zum Fernseher. Braucht Root.",
+      "iconUri": "https://raw.githubusercontent.com/page437/webos-systemtools/main/app/largeIcon.png",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/systemtools.html",
       "manifest": {
         "id": "io.github.page437.neustart",
-        "version": "1.2.0",
+        "version": "1.3.0",
         "type": "web",
-        "title": "Neustart",
-        "appDescription": "Zeigt, ob der Fernseher normal oder abgesichert gestartet ist, und startet ihn neu. Braucht Root.",
-        "iconUri": "https://raw.githubusercontent.com/page437/webos-neustart/main/app/largeIcon.png",
-        "sourceUrl": "https://github.com/page437/webos-neustart",
+        "title": "Systemtools",
+        "appDescription": "Kaltstart, schneller Startbildschirm Luma, Start-App und alle Infos zum Fernseher. Braucht Root.",
+        "iconUri": "https://raw.githubusercontent.com/page437/webos-systemtools/main/app/largeIcon.png",
+        "sourceUrl": "https://github.com/page437/webos-systemtools",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/page437/webos-neustart/releases/download/v1.2.0/io.github.page437.neustart_1.2.0_all.ipk",
+        "ipkUrl": "https://github.com/page437/webos-systemtools/releases/download/v1.3.0/io.github.page437.neustart_1.3.0_all.ipk",
         "ipkHash": {
-          "sha256": "cbbf0a8bbf4229b45ac3589bc14a5da42db3ddd18589e577e1f7c614a31612f6"
+          "sha256": "054215921a344c4d9f07338b877fda3cc67c44779d03cce75a9f4d0a20509aaa"
         },
-        "ipkSize": 12762
+        "ipkSize": 15120
       }
     },
     {
