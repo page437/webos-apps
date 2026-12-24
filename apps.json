@@ -6,7 +6,7 @@
     "iconUri": "https://raw.githubusercontent.com/page437/webos-exit-game/main/app/largeIcon.png",
     "sourceUrl": "https://github.com/page437/webos-exit-game",
     "rootRequired": false,
-    "ipkUrl": "https://github.com/page437/webos-exit-game/releases/download/v0.4.5/de.drs.exitgame_0.4.5_all.ipk"
+    "ipkUrl": "https://github.com/page437/webos-exit-game/releases/download/v0.4.7/de.drs.exitgame_0.4.7_all.ipk"
   },
   {
     "id": "de.drs.webradio",
