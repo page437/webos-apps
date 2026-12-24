@@ -48,22 +48,22 @@
       "id": "io.github.page437.luma",
       "title": "LUMA Apps Only",
       "shortDescription": "Launcher, der alle Apps als Kacheln auf einer Seite zeigt. Vier Größen, sechs Formen. Braucht Root.",
-      "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.4/app-icon-large.png",
+      "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.5/app-icon-large.png",
       "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/luma.html",
       "manifest": {
         "id": "io.github.page437.luma",
-        "version": "1.1.4",
+        "version": "1.1.5",
         "type": "native",
         "title": "LUMA Apps Only",
         "appDescription": "Launcher, der alle Apps als Kacheln auf einer Seite zeigt. Vier Größen, sechs Formen. Braucht Root.",
-        "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.4/app-icon-large.png",
+        "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.5/app-icon-large.png",
         "sourceUrl": "https://github.com/page437/lg-luma",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.1.4/io.github.page437.luma_1.1.4_arm.ipk",
+        "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.1.5/io.github.page437.luma_1.1.5_arm.ipk",
         "ipkHash": {
-          "sha256": "d4119664e4ec93916d0627247542d1dbae06685d69ee8e6525a745a26936fc12"
+          "sha256": "127299b7a35c566c1d0184eac47a67fbe445d8fca07e7c1cb2d33256a40044e8"
         },
-        "ipkSize": 20729040
+        "ipkSize": 20729658
       }
     },
     {
