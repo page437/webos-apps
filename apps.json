@@ -24,10 +24,10 @@
     "title": "Luma Apps",
     "description": "Startbildschirm mit allen Apps als Kacheln. In Systemtools einschalten für einen sehr schnellen Start.",
     "details": "descriptions/luma.html",
-    "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.0.1/app-icon-large.png",
+    "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.0/app-icon-large.png",
     "sourceUrl": "https://github.com/page437/lg-luma",
     "rootRequired": true,
-    "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.0.1/io.github.page437.luma_1.0.1_arm.ipk"
+    "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.1.0/io.github.page437.luma_1.1.0_arm.ipk"
   },
   {
     "id": "io.github.page437.neustart",

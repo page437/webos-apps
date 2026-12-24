@@ -48,22 +48,22 @@
       "id": "io.github.page437.luma",
       "title": "Luma Apps",
       "shortDescription": "Startbildschirm mit allen Apps als Kacheln. In Systemtools einschalten für einen sehr schnellen Start.",
-      "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.0.1/app-icon-large.png",
+      "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.0/app-icon-large.png",
       "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/luma.html",
       "manifest": {
         "id": "io.github.page437.luma",
-        "version": "1.0.1",
+        "version": "1.1.0",
         "type": "native",
         "title": "Luma Apps",
         "appDescription": "Startbildschirm mit allen Apps als Kacheln. In Systemtools einschalten für einen sehr schnellen Start.",
-        "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.0.1/app-icon-large.png",
+        "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.0/app-icon-large.png",
         "sourceUrl": "https://github.com/page437/lg-luma",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.0.1/io.github.page437.luma_1.0.1_arm.ipk",
+        "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.1.0/io.github.page437.luma_1.1.0_arm.ipk",
         "ipkHash": {
-          "sha256": "349b81eb61e2b21e8d972097e84956588076ff5c1388a4b9a02c38ea9152b1d5"
+          "sha256": "e60ea334e9410db59c3930ecc2d50fa58e4a17ae88a7dedeef4ed53d7a0aed48"
         },
-        "ipkSize": 20714738
+        "ipkSize": 20716126
       }
     },
     {
