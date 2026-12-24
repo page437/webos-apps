@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/page437/webos-apps/main/repo.json
 
 Alles wurde auf einem Fernseher mit webOS 6 benutzt. Inoffiziell, ohne Verbindung zu LG, Google oder YouTube.
 
-*Exit-Game, Webradio und Neustart created with [claude.ai](https://claude.ai) by page437, YouTube-Fassung extended with claude.ai by page437.*
+*Exit-Game, Webradio und Neustart created by page437 with [claude.ai](https://claude.ai), YouTube-Fassung extended by page437 with claude.ai.*
 
 ## Neue Version eintragen
 

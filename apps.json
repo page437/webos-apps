@@ -6,7 +6,7 @@
     "iconUri": "https://raw.githubusercontent.com/page437/webos-exit-game/main/app/largeIcon.png",
     "sourceUrl": "https://github.com/page437/webos-exit-game",
     "rootRequired": false,
-    "ipkUrl": "https://github.com/page437/webos-exit-game/releases/download/v0.4.7/de.drs.exitgame_0.4.7_all.ipk"
+    "ipkUrl": "https://github.com/page437/webos-exit-game/releases/download/v0.4.8/de.drs.exitgame_0.4.8_all.ipk"
   },
   {
     "id": "de.drs.webradio",
@@ -15,7 +15,7 @@
     "iconUri": "https://raw.githubusercontent.com/page437/webos-webradio/main/app/largeIcon.png",
     "sourceUrl": "https://github.com/page437/webos-webradio",
     "rootRequired": false,
-    "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.5.0/de.drs.webradio_1.5.0_all.ipk"
+    "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.5.1/de.drs.webradio_1.5.1_all.ipk"
   },
   {
     "id": "de.drs.neustart",
@@ -24,7 +24,7 @@
     "iconUri": "https://raw.githubusercontent.com/page437/webos-neustart/main/app/largeIcon.png",
     "sourceUrl": "https://github.com/page437/webos-neustart",
     "rootRequired": true,
-    "ipkUrl": "https://github.com/page437/webos-neustart/releases/download/v1.1.1/de.drs.neustart_1.1.1_all.ipk"
+    "ipkUrl": "https://github.com/page437/webos-neustart/releases/download/v1.1.2/de.drs.neustart_1.1.2_all.ipk"
   },
   {
     "id": "youtube.leanback.v4",
@@ -33,6 +33,6 @@
     "iconUri": "https://raw.githubusercontent.com/page437/youtube-webos-cobalt-adfree/main/assets/largeIcon.png",
     "sourceUrl": "https://github.com/page437/youtube-webos-cobalt-adfree/tree/rote-taste-standbild",
     "rootRequired": false,
-    "ipkUrl": "https://github.com/page437/webos-apps/releases/download/youtube-3.0.7/youtube.leanback.v4_3.0.7_arm.ipk"
+    "ipkUrl": "https://github.com/page437/webos-apps/releases/download/youtube-3.0.8/youtube.leanback.v4_3.0.8_arm.ipk"
   }
 ]

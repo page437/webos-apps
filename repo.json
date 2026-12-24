@@ -7,18 +7,18 @@
       "iconUri": "https://raw.githubusercontent.com/page437/webos-exit-game/main/app/largeIcon.png",
       "manifest": {
         "id": "de.drs.exitgame",
-        "version": "0.4.7",
+        "version": "0.4.8",
         "type": "web",
         "title": "Exit-Game",
         "appDescription": "Exit-Games auf dem Fernseher, gespielt mit den Handys.",
         "iconUri": "https://raw.githubusercontent.com/page437/webos-exit-game/main/app/largeIcon.png",
         "sourceUrl": "https://github.com/page437/webos-exit-game",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/page437/webos-exit-game/releases/download/v0.4.7/de.drs.exitgame_0.4.7_all.ipk",
+        "ipkUrl": "https://github.com/page437/webos-exit-game/releases/download/v0.4.8/de.drs.exitgame_0.4.8_all.ipk",
         "ipkHash": {
-          "sha256": "e859ebba0756644f6ce2ffa162992cdd8f7cfa4a3d448de9868fea243422084a"
+          "sha256": "d78de950a818e08b2f98dc9540abb6980e7563e9da5022a72b665deeb0d25162"
         },
-        "ipkSize": 67938
+        "ipkSize": 67918
       }
     },
     {
@@ -28,18 +28,18 @@
       "iconUri": "https://raw.githubusercontent.com/page437/webos-webradio/main/app/largeIcon.png",
       "manifest": {
         "id": "de.drs.webradio",
-        "version": "1.5.0",
+        "version": "1.5.1",
         "type": "web",
         "title": "Webradio",
         "appDescription": "Webradio mit Genres, Suche und Favoriten.",
         "iconUri": "https://raw.githubusercontent.com/page437/webos-webradio/main/app/largeIcon.png",
         "sourceUrl": "https://github.com/page437/webos-webradio",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.5.0/de.drs.webradio_1.5.0_all.ipk",
+        "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.5.1/de.drs.webradio_1.5.1_all.ipk",
         "ipkHash": {
-          "sha256": "54d699122a8aa3252e85b2fd50f9f231e4dad846502456a7e21f7ce75225a75e"
+          "sha256": "30abeb1555dfc5d4e81d191d9bd7160eff82474da4d409fe2d1526c3f06fc2da"
         },
-        "ipkSize": 24526
+        "ipkSize": 24520
       }
     },
     {
@@ -49,18 +49,18 @@
       "iconUri": "https://raw.githubusercontent.com/page437/webos-neustart/main/app/largeIcon.png",
       "manifest": {
         "id": "de.drs.neustart",
-        "version": "1.1.1",
+        "version": "1.1.2",
         "type": "web",
         "title": "Neustart",
         "appDescription": "Zeigt, wie der Fernseher gestartet ist, und startet ihn normal oder abgesichert neu.",
         "iconUri": "https://raw.githubusercontent.com/page437/webos-neustart/main/app/largeIcon.png",
         "sourceUrl": "https://github.com/page437/webos-neustart",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/page437/webos-neustart/releases/download/v1.1.1/de.drs.neustart_1.1.1_all.ipk",
+        "ipkUrl": "https://github.com/page437/webos-neustart/releases/download/v1.1.2/de.drs.neustart_1.1.2_all.ipk",
         "ipkHash": {
-          "sha256": "d0f40f93eb89580e5fabe564baab1117dec2a635b49f4e438ac7a803eb5276cf"
+          "sha256": "44e2b273cf901772091bf4fe63359b938236f04584cc245f79e8ebc044317230"
         },
-        "ipkSize": 12700
+        "ipkSize": 12698
       }
     },
     {
@@ -70,16 +70,16 @@
       "iconUri": "https://raw.githubusercontent.com/page437/youtube-webos-cobalt-adfree/main/assets/largeIcon.png",
       "manifest": {
         "id": "youtube.leanback.v4",
-        "version": "3.0.7",
+        "version": "3.0.8",
         "type": "native",
         "title": "YouTube Cobalt AdFree (page437)",
         "appDescription": "Fork von RF1705: dazu Standbild, belegbare Tasten und keine Nachfrage „Schaust du noch zu?“.",
         "iconUri": "https://raw.githubusercontent.com/page437/youtube-webos-cobalt-adfree/main/assets/largeIcon.png",
         "sourceUrl": "https://github.com/page437/youtube-webos-cobalt-adfree/tree/rote-taste-standbild",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/page437/webos-apps/releases/download/youtube-3.0.7/youtube.leanback.v4_3.0.7_arm.ipk",
+        "ipkUrl": "https://github.com/page437/webos-apps/releases/download/youtube-3.0.8/youtube.leanback.v4_3.0.8_arm.ipk",
         "ipkHash": {
-          "sha256": "260623b05d263d07fe30aaed022357fa53b1bb8b025e9fc4503f0b0828c32daf"
+          "sha256": "dcb04a1feebac4f392ce4e257fbf73985f33eec61081c2c7d9a4aa3f19b62efd"
         },
         "ipkSize": 18701398
       }
