@@ -1,35 +1,39 @@
 [
   {
-    "id": "de.drs.exitgame",
+    "id": "io.github.page437.exitgame",
     "title": "Exit-Game",
-    "description": "Exit-Games auf dem Fernseher, gespielt mit den Handys.",
+    "description": "Rätselspiele für die ganze Runde: Der Fernseher erzählt, die Handys sind die Controller.",
+    "details": "descriptions/exitgame.html",
     "iconUri": "https://raw.githubusercontent.com/page437/webos-exit-game/main/app/largeIcon.png",
     "sourceUrl": "https://github.com/page437/webos-exit-game",
     "rootRequired": false,
-    "ipkUrl": "https://github.com/page437/webos-exit-game/releases/download/v0.4.8/de.drs.exitgame_0.4.8_all.ipk"
+    "ipkUrl": "https://github.com/page437/webos-exit-game/releases/download/v0.5.0/io.github.page437.exitgame_0.5.0_all.ipk"
   },
   {
-    "id": "de.drs.webradio",
+    "id": "io.github.page437.webradio",
     "title": "Webradio",
-    "description": "Webradio mit Genres, Suche und Favoriten.",
+    "description": "Internetradio mit Genres, Suche, Favoriten und Zufallssender. Läuft auch mit ausgeschaltetem Bildschirm.",
+    "details": "descriptions/webradio.html",
     "iconUri": "https://raw.githubusercontent.com/page437/webos-webradio/main/app/largeIcon.png",
     "sourceUrl": "https://github.com/page437/webos-webradio",
     "rootRequired": false,
-    "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.5.1/de.drs.webradio_1.5.1_all.ipk"
+    "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.6.0/io.github.page437.webradio_1.6.0_all.ipk"
   },
   {
-    "id": "de.drs.neustart",
+    "id": "io.github.page437.neustart",
     "title": "Neustart",
-    "description": "Zeigt, wie der Fernseher gestartet ist, und startet ihn normal oder abgesichert neu.",
+    "description": "Zeigt, ob der Fernseher normal oder abgesichert gestartet ist, und startet ihn neu. Braucht Root.",
+    "details": "descriptions/neustart.html",
     "iconUri": "https://raw.githubusercontent.com/page437/webos-neustart/main/app/largeIcon.png",
     "sourceUrl": "https://github.com/page437/webos-neustart",
     "rootRequired": true,
-    "ipkUrl": "https://github.com/page437/webos-neustart/releases/download/v1.1.2/de.drs.neustart_1.1.2_all.ipk"
+    "ipkUrl": "https://github.com/page437/webos-neustart/releases/download/v1.2.0/io.github.page437.neustart_1.2.0_all.ipk"
   },
   {
     "id": "youtube.leanback.v4",
     "title": "YouTube Cobalt AdFree (page437)",
-    "description": "Fork von RF1705: dazu Standbild, belegbare Tasten und keine Nachfrage „Schaust du noch zu?“.",
+    "description": "YouTube ohne Werbung, dazu Standbild, Bildschirm aus und frei belegbare Tasten. Erweiterte Fassung der App von RF1705.",
+    "details": "descriptions/youtube.html",
     "iconUri": "https://raw.githubusercontent.com/page437/youtube-webos-cobalt-adfree/main/assets/largeIcon.png",
     "sourceUrl": "https://github.com/page437/youtube-webos-cobalt-adfree/tree/rote-taste-standbild",
     "rootRequired": false,
