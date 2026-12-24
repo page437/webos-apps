@@ -30,62 +30,62 @@
       "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/webradio.html",
       "manifest": {
         "id": "io.github.page437.webradio",
-        "version": "1.7.0",
+        "version": "1.7.1",
         "type": "web",
         "title": "Webradio",
         "appDescription": "Internetradio mit Genres, Suche, Favoriten und Zufallssender. Läuft auch mit ausgeschaltetem Bildschirm.",
         "iconUri": "https://raw.githubusercontent.com/page437/webos-webradio/main/app/largeIcon.png",
         "sourceUrl": "https://github.com/page437/webos-webradio",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.7.0/io.github.page437.webradio_1.7.0_all.ipk",
+        "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.7.1/io.github.page437.webradio_1.7.1_all.ipk",
         "ipkHash": {
-          "sha256": "fa15e746e6e227ee580bcea2d5dda66cdba0c22022305d5a1ccf24a5d5a46199"
+          "sha256": "864bedbc4037579e7c5698193528fc91ddcb792cf9511935fd40413219ccba48"
         },
-        "ipkSize": 30668
+        "ipkSize": 29826
       }
     },
     {
       "id": "io.github.page437.luma",
-      "title": "Luma Apps",
-      "shortDescription": "Startbildschirm mit allen Apps als Kacheln. In Systemtools einschalten für einen sehr schnellen Start.",
-      "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.0/app-icon-large.png",
+      "title": "LUMA Apps Only",
+      "shortDescription": "Launcher, der alle Apps als Kacheln auf einer Seite zeigt. Vier Größen, sechs Formen. Braucht Root.",
+      "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.1/app-icon-large.png",
       "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/luma.html",
       "manifest": {
         "id": "io.github.page437.luma",
-        "version": "1.1.0",
+        "version": "1.1.1",
         "type": "native",
-        "title": "Luma Apps",
-        "appDescription": "Startbildschirm mit allen Apps als Kacheln. In Systemtools einschalten für einen sehr schnellen Start.",
-        "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.0/app-icon-large.png",
+        "title": "LUMA Apps Only",
+        "appDescription": "Launcher, der alle Apps als Kacheln auf einer Seite zeigt. Vier Größen, sechs Formen. Braucht Root.",
+        "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.1/app-icon-large.png",
         "sourceUrl": "https://github.com/page437/lg-luma",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.1.0/io.github.page437.luma_1.1.0_arm.ipk",
+        "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.1.1/io.github.page437.luma_1.1.1_arm.ipk",
         "ipkHash": {
-          "sha256": "e60ea334e9410db59c3930ecc2d50fa58e4a17ae88a7dedeef4ed53d7a0aed48"
+          "sha256": "5f693adf1458ab4976079d4c1caaadec76c071aae188837ab212c16c13d8b10c"
         },
-        "ipkSize": 20716126
+        "ipkSize": 20716876
       }
     },
     {
       "id": "io.github.page437.neustart",
       "title": "Systemtools",
-      "shortDescription": "Kaltstart, schneller Startbildschirm Luma, Start-App und alle Infos zum Fernseher. Braucht Root.",
+      "shortDescription": "Kaltstart, Startbildschirm, Start-App und alle Infos zum Fernseher. Braucht Root.",
       "iconUri": "https://raw.githubusercontent.com/page437/webos-systemtools/main/app/largeIcon.png",
       "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/systemtools.html",
       "manifest": {
         "id": "io.github.page437.neustart",
-        "version": "1.3.0",
+        "version": "1.3.1",
         "type": "web",
         "title": "Systemtools",
-        "appDescription": "Kaltstart, schneller Startbildschirm Luma, Start-App und alle Infos zum Fernseher. Braucht Root.",
+        "appDescription": "Kaltstart, Startbildschirm, Start-App und alle Infos zum Fernseher. Braucht Root.",
         "iconUri": "https://raw.githubusercontent.com/page437/webos-systemtools/main/app/largeIcon.png",
         "sourceUrl": "https://github.com/page437/webos-systemtools",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/page437/webos-systemtools/releases/download/v1.3.0/io.github.page437.neustart_1.3.0_all.ipk",
+        "ipkUrl": "https://github.com/page437/webos-systemtools/releases/download/v1.3.1/io.github.page437.neustart_1.3.1_all.ipk",
         "ipkHash": {
-          "sha256": "054215921a344c4d9f07338b877fda3cc67c44779d03cce75a9f4d0a20509aaa"
+          "sha256": "988453055232d8a7d89b697b7b50b25f20d88379781978095589eaf8073dee11"
         },
-        "ipkSize": 15120
+        "ipkSize": 15124
       }
     },
     {

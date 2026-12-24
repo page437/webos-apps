@@ -17,27 +17,27 @@
     "iconUri": "https://raw.githubusercontent.com/page437/webos-webradio/main/app/largeIcon.png",
     "sourceUrl": "https://github.com/page437/webos-webradio",
     "rootRequired": false,
-    "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.7.0/io.github.page437.webradio_1.7.0_all.ipk"
+    "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.7.1/io.github.page437.webradio_1.7.1_all.ipk"
   },
   {
     "id": "io.github.page437.luma",
-    "title": "Luma Apps",
-    "description": "Startbildschirm mit allen Apps als Kacheln. In Systemtools einschalten für einen sehr schnellen Start.",
+    "title": "LUMA Apps Only",
+    "description": "Launcher, der alle Apps als Kacheln auf einer Seite zeigt. Vier Größen, sechs Formen. Braucht Root.",
     "details": "descriptions/luma.html",
-    "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.0/app-icon-large.png",
+    "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.1/app-icon-large.png",
     "sourceUrl": "https://github.com/page437/lg-luma",
     "rootRequired": true,
-    "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.1.0/io.github.page437.luma_1.1.0_arm.ipk"
+    "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.1.1/io.github.page437.luma_1.1.1_arm.ipk"
   },
   {
     "id": "io.github.page437.neustart",
     "title": "Systemtools",
-    "description": "Kaltstart, schneller Startbildschirm Luma, Start-App und alle Infos zum Fernseher. Braucht Root.",
+    "description": "Kaltstart, Startbildschirm, Start-App und alle Infos zum Fernseher. Braucht Root.",
     "details": "descriptions/systemtools.html",
     "iconUri": "https://raw.githubusercontent.com/page437/webos-systemtools/main/app/largeIcon.png",
     "sourceUrl": "https://github.com/page437/webos-systemtools",
     "rootRequired": true,
-    "ipkUrl": "https://github.com/page437/webos-systemtools/releases/download/v1.3.0/io.github.page437.neustart_1.3.0_all.ipk"
+    "ipkUrl": "https://github.com/page437/webos-systemtools/releases/download/v1.3.1/io.github.page437.neustart_1.3.1_all.ipk"
   },
   {
     "id": "youtube.leanback.v4",
