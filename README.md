@@ -23,7 +23,9 @@ https://raw.githubusercontent.com/page437/webos-apps/main/repo.json
 1. **Luma Apps** und **Systemtools** installieren. Einen vorhandenen Home Chooser vorher deinstallieren.
 2. In **Systemtools** „Startbildschirm und Start-App“ öffnen und den Startbildschirm auf **Luma** stellen.
 
-Nach einem Kaltstart steht Luma dann nach rund 24 Sekunden im Bild, ohne LG-Menü oder HDMI-Eingang davor (gemessen auf webOS 6.5.3). Zurück zum LG-Menü geht es an derselben Stelle, bitte auch vor dem Deinstallieren von Luma.
+Nach einem Kaltstart steht Luma dann nach rund 24 Sekunden im Bild, ohne LG-Menü oder HDMI-Eingang davor (gemessen auf webOS 6.5.3). Zurück zum LG-Menü geht es an derselben Stelle, bitte auch vor dem Deinstallieren von Luma. Nach einem Update von Luma einmal auf das LG-Menü und wieder auf Luma stellen, sonst kann noch die alte Version starten.
+
+Die Home-Taste wechselt automatisch mit. In Systemtools lässt sich auch eine Start-App wählen, die nach einem Kaltstart gleich aufgeht.
 
 ## Hinweise
 
