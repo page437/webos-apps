@@ -48,22 +48,22 @@
       "id": "io.github.page437.luma",
       "title": "LUMA Apps Only",
       "shortDescription": "Launcher, der alle Apps als Kacheln auf einer Seite zeigt. Vier Größen, sechs Formen. Braucht Root.",
-      "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.1/app-icon-large.png",
+      "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.3/app-icon-large.png",
       "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/luma.html",
       "manifest": {
         "id": "io.github.page437.luma",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "type": "native",
         "title": "LUMA Apps Only",
         "appDescription": "Launcher, der alle Apps als Kacheln auf einer Seite zeigt. Vier Größen, sechs Formen. Braucht Root.",
-        "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.1/app-icon-large.png",
+        "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.3/app-icon-large.png",
         "sourceUrl": "https://github.com/page437/lg-luma",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.1.1/io.github.page437.luma_1.1.1_arm.ipk",
+        "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.1.3/io.github.page437.luma_1.1.3_arm.ipk",
         "ipkHash": {
-          "sha256": "5f693adf1458ab4976079d4c1caaadec76c071aae188837ab212c16c13d8b10c"
+          "sha256": "7f1e712ec401ff4350c1218aa78492cc0bc59e7d941353364fc957dbc3d44b2c"
         },
-        "ipkSize": 20716876
+        "ipkSize": 20716754
       }
     },
     {
@@ -74,18 +74,18 @@
       "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/systemtools.html",
       "manifest": {
         "id": "io.github.page437.neustart",
-        "version": "1.3.1",
+        "version": "1.3.2",
         "type": "web",
         "title": "Systemtools",
         "appDescription": "Kaltstart, Startbildschirm, Start-App und alle Infos zum Fernseher. Braucht Root.",
         "iconUri": "https://raw.githubusercontent.com/page437/webos-systemtools/main/app/largeIcon.png",
         "sourceUrl": "https://github.com/page437/webos-systemtools",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/page437/webos-systemtools/releases/download/v1.3.1/io.github.page437.neustart_1.3.1_all.ipk",
+        "ipkUrl": "https://github.com/page437/webos-systemtools/releases/download/v1.3.2/io.github.page437.neustart_1.3.2_all.ipk",
         "ipkHash": {
-          "sha256": "988453055232d8a7d89b697b7b50b25f20d88379781978095589eaf8073dee11"
+          "sha256": "50e597714f7434138589b5d360087a22afcf6cdd5b95bedb8b03371561c732e6"
         },
-        "ipkSize": 15124
+        "ipkSize": 15304
       }
     },
     {
