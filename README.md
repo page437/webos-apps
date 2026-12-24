@@ -14,11 +14,12 @@ https://raw.githubusercontent.com/page437/webos-apps/main/repo.json
 |---|---|
 | [Exit-Game](https://github.com/page437/webos-exit-game) | Exit-Games auf dem Fernseher, die Handys sind die Spielgeräte |
 | [Webradio](https://github.com/page437/webos-webradio) | Radiosender nach Genre, Suche und Favoriten |
+| [Neustart](https://github.com/page437/webos-neustart) | zeigt, wie der Fernseher gestartet ist, und startet ihn normal oder abgesichert neu (braucht Root) |
 | [YouTube Cobalt AdFree](https://github.com/page437/youtube-webos-cobalt-adfree) | erweiterte Fassung der App von [RF1705](https://github.com/RF1705/youtube-webos-cobalt-adfree). Sie ersetzt eine vorhandene YouTube-AdFree-App mit derselben Kennung. |
 
 Alles wurde auf einem Fernseher mit webOS 6 benutzt. Inoffiziell, ohne Verbindung zu LG, Google oder YouTube.
 
-*Exit-Game und Webradio created with [claude.ai](https://claude.ai) by page437, YouTube-Fassung extended with claude.ai by page437.*
+*Exit-Game, Webradio und Neustart created with [claude.ai](https://claude.ai) by page437, YouTube-Fassung extended with claude.ai by page437.*
 
 ## Neue Version eintragen
 

@@ -18,6 +18,15 @@
     "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.5.0/de.drs.webradio_1.5.0_all.ipk"
   },
   {
+    "id": "de.drs.neustart",
+    "title": "Neustart",
+    "description": "Zeigt, wie der Fernseher gestartet ist, und startet ihn normal oder abgesichert neu.",
+    "iconUri": "https://raw.githubusercontent.com/page437/webos-neustart/main/app/largeIcon.png",
+    "sourceUrl": "https://github.com/page437/webos-neustart",
+    "rootRequired": true,
+    "ipkUrl": "https://github.com/page437/webos-neustart/releases/download/v1.1.1/de.drs.neustart_1.1.1_all.ipk"
+  },
+  {
     "id": "youtube.leanback.v4",
     "title": "YouTube Cobalt AdFree (page437)",
     "description": "Fork von RF1705: dazu Standbild, belegbare Tasten und keine Nachfrage „Schaust du noch zu?“.",
