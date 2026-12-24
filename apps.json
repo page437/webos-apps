@@ -17,7 +17,7 @@
     "iconUri": "https://raw.githubusercontent.com/page437/webos-webradio/main/app/largeIcon.png",
     "sourceUrl": "https://github.com/page437/webos-webradio",
     "rootRequired": false,
-    "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.6.1/io.github.page437.webradio_1.6.1_all.ipk"
+    "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.7.0/io.github.page437.webradio_1.7.0_all.ipk"
   },
   {
     "id": "io.github.page437.luma",

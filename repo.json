@@ -30,18 +30,18 @@
       "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/webradio.html",
       "manifest": {
         "id": "io.github.page437.webradio",
-        "version": "1.6.1",
+        "version": "1.7.0",
         "type": "web",
         "title": "Webradio",
         "appDescription": "Internetradio mit Genres, Suche, Favoriten und Zufallssender. Läuft auch mit ausgeschaltetem Bildschirm.",
         "iconUri": "https://raw.githubusercontent.com/page437/webos-webradio/main/app/largeIcon.png",
         "sourceUrl": "https://github.com/page437/webos-webradio",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.6.1/io.github.page437.webradio_1.6.1_all.ipk",
+        "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.7.0/io.github.page437.webradio_1.7.0_all.ipk",
         "ipkHash": {
-          "sha256": "5d55755311b9154bd7d4fa3aeca1299147a707cd8befec530ce2899399a23013"
+          "sha256": "fa15e746e6e227ee580bcea2d5dda66cdba0c22022305d5a1ccf24a5d5a46199"
         },
-        "ipkSize": 24628
+        "ipkSize": 30668
       }
     },
     {
