@@ -24,10 +24,10 @@
     "title": "LUMA Apps Only",
     "description": "Launcher, der alle Apps als Kacheln auf einer Seite zeigt. Mit LG-Design, App-Umschalter, Bluetooth und Akkuanzeige. Braucht Root.",
     "details": "descriptions/luma.html",
-    "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.6.2/app-icon-large.png",
+    "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.6.4/app-icon-large.png",
     "sourceUrl": "https://github.com/page437/lg-luma",
     "rootRequired": true,
-    "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.6.2/io.github.page437.luma_1.6.2_arm.ipk"
+    "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.6.4/io.github.page437.luma_1.6.4_arm.ipk"
   },
   {
     "id": "io.github.page437.systemtools",

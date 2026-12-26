@@ -48,22 +48,22 @@
       "id": "io.github.page437.luma",
       "title": "LUMA Apps Only",
       "shortDescription": "Launcher, der alle Apps als Kacheln auf einer Seite zeigt. Mit LG-Design, App-Umschalter, Bluetooth und Akkuanzeige. Braucht Root.",
-      "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.6.2/app-icon-large.png",
+      "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.6.4/app-icon-large.png",
       "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/luma.html",
       "manifest": {
         "id": "io.github.page437.luma",
-        "version": "1.6.2",
+        "version": "1.6.4",
         "type": "native",
         "title": "LUMA Apps Only",
         "appDescription": "Launcher, der alle Apps als Kacheln auf einer Seite zeigt. Mit LG-Design, App-Umschalter, Bluetooth und Akkuanzeige. Braucht Root.",
-        "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.6.2/app-icon-large.png",
+        "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.6.4/app-icon-large.png",
         "sourceUrl": "https://github.com/page437/lg-luma",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.6.2/io.github.page437.luma_1.6.2_arm.ipk",
+        "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.6.4/io.github.page437.luma_1.6.4_arm.ipk",
         "ipkHash": {
-          "sha256": "f61f1c867c3179290078470b14ad10b03486136ec829697f89e2cfd7c878c0a0"
+          "sha256": "c65112edffd3203b6dc31900db500d1848ba3606a37c5a8e7b218240115ca158"
         },
-        "ipkSize": 20768388
+        "ipkSize": 20770660
       }
     },
     {
