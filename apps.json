@@ -22,22 +22,22 @@
   {
     "id": "io.github.page437.luma",
     "title": "LUMA Apps Only",
-    "description": "Launcher, der alle Apps als Kacheln auf einer Seite zeigt. Vier Größen, sechs Formen. Braucht Root.",
+    "description": "Launcher, der alle Apps als Kacheln auf einer Seite zeigt. Mit LG-Design, App-Umschalter, Bluetooth und Akkuanzeige. Braucht Root.",
     "details": "descriptions/luma.html",
-    "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.1.5/app-icon-large.png",
+    "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.6.2/app-icon-large.png",
     "sourceUrl": "https://github.com/page437/lg-luma",
     "rootRequired": true,
-    "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.1.5/io.github.page437.luma_1.1.5_arm.ipk"
+    "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.6.2/io.github.page437.luma_1.6.2_arm.ipk"
   },
   {
     "id": "io.github.page437.neustart",
     "title": "Systemtools",
-    "description": "Kaltstart, Startbildschirm, Start-App und alle Infos zum Fernseher. Braucht Root.",
+    "description": "CPU- und RAM-Auslastung, Kaltstart, Startbildschirm, Start-App und alle Infos zum Fernseher. Braucht Root.",
     "details": "descriptions/systemtools.html",
     "iconUri": "https://raw.githubusercontent.com/page437/webos-systemtools/main/app/largeIcon.png",
     "sourceUrl": "https://github.com/page437/webos-systemtools",
     "rootRequired": true,
-    "ipkUrl": "https://github.com/page437/webos-systemtools/releases/download/v1.3.2/io.github.page437.neustart_1.3.2_all.ipk"
+    "ipkUrl": "https://github.com/page437/webos-systemtools/releases/download/v1.5.0/io.github.page437.neustart_1.5.0_all.ipk"
   },
   {
     "id": "youtube.leanback.v4",

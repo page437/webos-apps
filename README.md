@@ -14,8 +14,8 @@ https://raw.githubusercontent.com/page437/webos-apps/main/repo.json
 |---|---|
 | [Exit-Game](https://github.com/page437/webos-exit-game) | Exit-Games auf dem Fernseher, die Handys sind die Spielgeräte |
 | [Webradio](https://github.com/page437/webos-webradio) | Radiosender nach Genre, Suche und Favoriten |
-| [LUMA Apps Only](https://github.com/page437/lg-luma) | alle Apps als Kacheln auf einer Seite, erweiterte Fassung des Launchers von [ecklf](https://github.com/ecklf/lg-luma) (braucht Root) |
-| [Systemtools](https://github.com/page437/webos-systemtools) | Kaltstart, Startbildschirm, Start-App und alle Infos zum Fernseher (braucht Root) |
+| [LUMA Apps Only](https://github.com/page437/lg-luma) | alle Apps als Kacheln auf einer Seite, mit LG-Design, App-Umschalter, Bluetooth und Akkuanzeige, erweiterte Fassung des Launchers von [ecklf](https://github.com/ecklf/lg-luma) (braucht Root) |
+| [Systemtools](https://github.com/page437/webos-systemtools) | CPU- und RAM-Auslastung, Kaltstart, Startbildschirm, Start-App und alle Infos zum Fernseher (braucht Root) |
 | [YouTube Cobalt AdFree](https://github.com/page437/youtube-webos-cobalt-adfree) | erweiterte Fassung der App von [RF1705](https://github.com/RF1705/youtube-webos-cobalt-adfree). Sie ersetzt eine vorhandene YouTube-AdFree-App mit derselben Kennung. |
 
 ## Hinweise
