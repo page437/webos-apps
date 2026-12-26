@@ -67,25 +67,25 @@
       }
     },
     {
-      "id": "io.github.page437.neustart",
+      "id": "io.github.page437.systemtools",
       "title": "Systemtools",
       "shortDescription": "CPU- und RAM-Auslastung, Kaltstart, Startbildschirm, Start-App und alle Infos zum Fernseher. Braucht Root.",
       "iconUri": "https://raw.githubusercontent.com/page437/webos-systemtools/main/app/largeIcon.png",
       "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/systemtools.html",
       "manifest": {
-        "id": "io.github.page437.neustart",
-        "version": "1.5.0",
+        "id": "io.github.page437.systemtools",
+        "version": "1.6.0",
         "type": "web",
         "title": "Systemtools",
         "appDescription": "CPU- und RAM-Auslastung, Kaltstart, Startbildschirm, Start-App und alle Infos zum Fernseher. Braucht Root.",
         "iconUri": "https://raw.githubusercontent.com/page437/webos-systemtools/main/app/largeIcon.png",
         "sourceUrl": "https://github.com/page437/webos-systemtools",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/page437/webos-systemtools/releases/download/v1.5.0/io.github.page437.neustart_1.5.0_all.ipk",
+        "ipkUrl": "https://github.com/page437/webos-systemtools/releases/download/v1.6.0/io.github.page437.systemtools_1.6.0_all.ipk",
         "ipkHash": {
-          "sha256": "3f6a24402f78271d8b9ce2f68bc37ebffe0ae8cdd4d72d1438776b7e4d7ffe66"
+          "sha256": "f6899a004675777e6320e33a84915ab1f2851ac3dae9882dbdbbf5f6de56e0d7"
         },
-        "ipkSize": 15800
+        "ipkSize": 15818
       }
     },
     {

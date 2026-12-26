@@ -30,14 +30,14 @@
     "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.6.2/io.github.page437.luma_1.6.2_arm.ipk"
   },
   {
-    "id": "io.github.page437.neustart",
+    "id": "io.github.page437.systemtools",
     "title": "Systemtools",
     "description": "CPU- und RAM-Auslastung, Kaltstart, Startbildschirm, Start-App und alle Infos zum Fernseher. Braucht Root.",
     "details": "descriptions/systemtools.html",
     "iconUri": "https://raw.githubusercontent.com/page437/webos-systemtools/main/app/largeIcon.png",
     "sourceUrl": "https://github.com/page437/webos-systemtools",
     "rootRequired": true,
-    "ipkUrl": "https://github.com/page437/webos-systemtools/releases/download/v1.5.0/io.github.page437.neustart_1.5.0_all.ipk"
+    "ipkUrl": "https://github.com/page437/webos-systemtools/releases/download/v1.6.0/io.github.page437.systemtools_1.6.0_all.ipk"
   },
   {
     "id": "youtube.leanback.v4",

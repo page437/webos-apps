@@ -20,7 +20,7 @@ https://raw.githubusercontent.com/page437/webos-apps/main/repo.json
 
 ## Hinweise
 
-**Neue Kennungen:** Exit-Game (ab 0.5.0), Webradio (ab 1.6.0) und Neustart (ab 1.2.0, jetzt Systemtools) heißen intern jetzt `io.github.page437.…` statt `de.drs.…`. Der Fernseher hält sie deshalb für neue Apps: neu installieren und die alten löschen. Favoriten und Kacheln im Webradio wandern nicht von selbst mit.
+**Neue Kennungen:** Exit-Game (ab 0.5.0) und Webradio (ab 1.6.0) heißen intern jetzt `io.github.page437.…` statt `de.drs.…`. Systemtools heißt ab 1.6.0 `io.github.page437.systemtools` statt `io.github.page437.neustart`. Der Fernseher hält sie deshalb für neue Apps: neu installieren und die alten löschen. Favoriten und Kacheln im Webradio wandern nicht von selbst mit.
 
 Alles wurde auf einem Fernseher mit webOS 6 benutzt. Inoffiziell, ohne Verbindung zu LG, Google oder YouTube.
 
