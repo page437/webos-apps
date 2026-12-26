@@ -24,10 +24,10 @@
     "title": "LUMA Apps Only",
     "description": "Launcher, der alle Apps als Kacheln auf einer Seite zeigt. Mit LG-Design, App-Umschalter, Bluetooth und Akkuanzeige. Braucht Root.",
     "details": "descriptions/luma.html",
-    "iconUri": "https://github.com/page437/lg-luma/releases/download/v1.6.4/app-icon-large.png",
+    "iconUri": "https://github.com/page437/lg-luma/releases/download/v3.28.0-p437.170/app-icon-large.png",
     "sourceUrl": "https://github.com/page437/lg-luma",
     "rootRequired": true,
-    "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v1.6.4/io.github.page437.luma_1.6.4_arm.ipk"
+    "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v3.28.0-p437.170/io.github.page437.luma_3.28.0-p437.170_arm.ipk"
   },
   {
     "id": "io.github.page437.systemtools",
@@ -47,6 +47,6 @@
     "iconUri": "https://raw.githubusercontent.com/page437/youtube-webos-cobalt-adfree/main/assets/largeIcon.png",
     "sourceUrl": "https://github.com/page437/youtube-webos-cobalt-adfree/tree/rote-taste-standbild",
     "rootRequired": false,
-    "ipkUrl": "https://github.com/page437/webos-apps/releases/download/youtube-3.0.8/youtube.leanback.v4_3.0.8_arm.ipk"
+    "ipkUrl": "https://github.com/page437/webos-apps/releases/download/youtube-3.0.1-p437.308/youtube.leanback.v4_3.0.1-p437.308_arm.ipk"
   }
 ]
