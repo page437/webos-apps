@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/page437/webos-apps/main/repo.json
 
 Alles wurde auf einem Fernseher mit webOS 6 benutzt. Inoffiziell, ohne Verbindung zu LG, Google oder YouTube.
 
-*AstroCubrix created by ctm, Exit-Game, Webradio und Systemtools created by page437 with assistance from [Claude](https://claude.ai). LUMA Apps Only und die YouTube-Fassung extended by page437 with assistance from Claude.*
+*AstroCubrix, Exit-Game, Webradio und Systemtools created by page437 with assistance from [Claude](https://claude.ai). LUMA Apps Only und die YouTube-Fassung extended by page437 with assistance from Claude.*
 
 ## Neue Version eintragen
 
