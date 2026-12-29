@@ -10,14 +10,14 @@
     "ipkUrl": "https://github.com/page437/webos-exit-game/releases/download/v0.5.0/io.github.page437.exitgame_0.5.0_all.ipk"
   },
   {
-    "id": "de.ctm.astrocubrix",
+    "id": "io.github.page437.astrocubrix",
     "title": "AstroCubrix",
     "description": "Actionspiel in bunten Pixeln: Klötze sammeln, Raumschiff Stück für Stück bauen, Endgegner besiegen. Kostenlose Shareware-Version.",
     "details": "descriptions/astrocubrix.html",
     "iconUri": "https://raw.githubusercontent.com/page437/webos-apps/main/icons/astrocubrix.png",
     "sourceUrl": "https://github.com/page437/webos-apps",
     "rootRequired": false,
-    "ipkUrl": "https://github.com/page437/webos-apps/releases/download/astrocubrix-0.9.6/de.ctm.astrocubrix_0.9.6_all.ipk"
+    "ipkUrl": "https://github.com/page437/webos-apps/releases/download/astrocubrix-0.9.7/io.github.page437.astrocubrix_0.9.7_all.ipk"
   },
   {
     "id": "io.github.page437.webradio",
