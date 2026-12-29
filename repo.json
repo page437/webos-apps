@@ -1,0 +1,136 @@
+{
+  "packages": [
+    {
+      "id": "io.github.page437.exitgame",
+      "title": "Exit-Game",
+      "shortDescription": "Rätselspiele für die ganze Runde: Der Fernseher erzählt, die Handys sind die Controller.",
+      "iconUri": "https://raw.githubusercontent.com/page437/webos-exit-game/main/app/largeIcon.png",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/exitgame.html",
+      "manifest": {
+        "id": "io.github.page437.exitgame",
+        "version": "0.5.0",
+        "type": "web",
+        "title": "Exit-Game",
+        "appDescription": "Rätselspiele für die ganze Runde: Der Fernseher erzählt, die Handys sind die Controller.",
+        "iconUri": "https://raw.githubusercontent.com/page437/webos-exit-game/main/app/largeIcon.png",
+        "sourceUrl": "https://github.com/page437/webos-exit-game",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/page437/webos-exit-game/releases/download/v0.5.0/io.github.page437.exitgame_0.5.0_all.ipk",
+        "ipkHash": {
+          "sha256": "ae6b1e9aafd18e07f799cc92a2fbc3d576663f697019834523cffdc886bfdf8f"
+        },
+        "ipkSize": 68016
+      }
+    },
+    {
+      "id": "de.ctm.astrocubrix",
+      "title": "AstroCubrix",
+      "shortDescription": "Actionspiel in bunten Pixeln: Klötze sammeln, Raumschiff Stück für Stück bauen, Endgegner besiegen. Kostenlose Shareware-Version.",
+      "iconUri": "https://raw.githubusercontent.com/page437/webos-apps/main/icons/astrocubrix.png",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/astrocubrix.html",
+      "manifest": {
+        "id": "de.ctm.astrocubrix",
+        "version": "0.9.6",
+        "type": "web",
+        "title": "AstroCubrix",
+        "appDescription": "Actionspiel in bunten Pixeln: Klötze sammeln, Raumschiff Stück für Stück bauen, Endgegner besiegen. Kostenlose Shareware-Version.",
+        "iconUri": "https://raw.githubusercontent.com/page437/webos-apps/main/icons/astrocubrix.png",
+        "sourceUrl": "https://github.com/page437/webos-apps",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/page437/webos-apps/releases/download/astrocubrix-0.9.6/de.ctm.astrocubrix_0.9.6_all.ipk",
+        "ipkHash": {
+          "sha256": "7c4558e7e79aba76046e522b022c344855f3fdc3b0642e44cedaaa17c91c82d1"
+        },
+        "ipkSize": 178600
+      }
+    },
+    {
+      "id": "io.github.page437.webradio",
+      "title": "Webradio",
+      "shortDescription": "Internetradio mit Genres, Suche, Favoriten und Zufallssender. Läuft auch mit ausgeschaltetem Bildschirm.",
+      "iconUri": "https://raw.githubusercontent.com/page437/webos-webradio/main/app/largeIcon.png",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/webradio.html",
+      "manifest": {
+        "id": "io.github.page437.webradio",
+        "version": "1.7.1",
+        "type": "web",
+        "title": "Webradio",
+        "appDescription": "Internetradio mit Genres, Suche, Favoriten und Zufallssender. Läuft auch mit ausgeschaltetem Bildschirm.",
+        "iconUri": "https://raw.githubusercontent.com/page437/webos-webradio/main/app/largeIcon.png",
+        "sourceUrl": "https://github.com/page437/webos-webradio",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/page437/webos-webradio/releases/download/v1.7.1/io.github.page437.webradio_1.7.1_all.ipk",
+        "ipkHash": {
+          "sha256": "864bedbc4037579e7c5698193528fc91ddcb792cf9511935fd40413219ccba48"
+        },
+        "ipkSize": 29826
+      }
+    },
+    {
+      "id": "io.github.page437.luma",
+      "title": "LUMA Apps Only",
+      "shortDescription": "Launcher, der alle Apps als Kacheln auf einer Seite zeigt. Mit LG-Design, App-Umschalter, Bluetooth und Akkuanzeige. Braucht Root.",
+      "iconUri": "https://github.com/page437/lg-luma/releases/download/v3.28.0-p437.179/app-icon-large.png",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/luma.html",
+      "manifest": {
+        "id": "io.github.page437.luma",
+        "version": "3.28.0-p437.179",
+        "type": "native",
+        "title": "LUMA Apps Only",
+        "appDescription": "Launcher, der alle Apps als Kacheln auf einer Seite zeigt. Mit LG-Design, App-Umschalter, Bluetooth und Akkuanzeige. Braucht Root.",
+        "iconUri": "https://github.com/page437/lg-luma/releases/download/v3.28.0-p437.179/app-icon-large.png",
+        "sourceUrl": "https://github.com/page437/lg-luma",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/page437/lg-luma/releases/download/v3.28.0-p437.179/io.github.page437.luma_3.28.0-p437.179_arm.ipk",
+        "ipkHash": {
+          "sha256": "f4a251e3b1a2ee0c872ce064d10533832f870215a9e78fc361eb527e16be8a83"
+        },
+        "ipkSize": 21585080
+      }
+    },
+    {
+      "id": "io.github.page437.systemtools",
+      "title": "Systemtools",
+      "shortDescription": "CPU- und RAM-Auslastung, Kaltstart, Startbildschirm, Start-App und alle Infos zum Fernseher. Braucht Root.",
+      "iconUri": "https://raw.githubusercontent.com/page437/webos-systemtools/main/app/largeIcon.png",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/systemtools.html",
+      "manifest": {
+        "id": "io.github.page437.systemtools",
+        "version": "1.6.0",
+        "type": "web",
+        "title": "Systemtools",
+        "appDescription": "CPU- und RAM-Auslastung, Kaltstart, Startbildschirm, Start-App und alle Infos zum Fernseher. Braucht Root.",
+        "iconUri": "https://raw.githubusercontent.com/page437/webos-systemtools/main/app/largeIcon.png",
+        "sourceUrl": "https://github.com/page437/webos-systemtools",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/page437/webos-systemtools/releases/download/v1.6.0/io.github.page437.systemtools_1.6.0_all.ipk",
+        "ipkHash": {
+          "sha256": "f6899a004675777e6320e33a84915ab1f2851ac3dae9882dbdbbf5f6de56e0d7"
+        },
+        "ipkSize": 15818
+      }
+    },
+    {
+      "id": "youtube.leanback.v4",
+      "title": "YouTube Cobalt AdFree (page437)",
+      "shortDescription": "YouTube ohne Werbung, dazu Standbild, Bildschirm aus und frei belegbare Tasten. Erweiterte Fassung der App von RF1705.",
+      "iconUri": "https://raw.githubusercontent.com/page437/youtube-webos-cobalt-adfree/main/assets/largeIcon.png",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/youtube.html",
+      "manifest": {
+        "id": "youtube.leanback.v4",
+        "version": "3.0.1-p437.308",
+        "type": "native",
+        "title": "YouTube Cobalt AdFree (page437)",
+        "appDescription": "YouTube ohne Werbung, dazu Standbild, Bildschirm aus und frei belegbare Tasten. Erweiterte Fassung der App von RF1705.",
+        "iconUri": "https://raw.githubusercontent.com/page437/youtube-webos-cobalt-adfree/main/assets/largeIcon.png",
+        "sourceUrl": "https://github.com/page437/youtube-webos-cobalt-adfree/tree/rote-taste-standbild",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/page437/webos-apps/releases/download/youtube-3.0.1-p437.308/youtube.leanback.v4_3.0.1-p437.308_arm.ipk",
+        "ipkHash": {
+          "sha256": "05886ad8ce65cceb98be9c41d8e8a0d8d459b6385f005b2a191a5109d4a35929"
+        },
+        "ipkSize": 18701394
+      }
+    }
+  ]
+}
