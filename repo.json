@@ -30,18 +30,18 @@
       "fullDescriptionUrl": "https://raw.githubusercontent.com/page437/webos-apps/main/descriptions/astrocubrix.html",
       "manifest": {
         "id": "io.github.page437.astrocubrix",
-        "version": "0.9.9",
+        "version": "0.9.10",
         "type": "web",
         "title": "AstroCubrix",
         "appDescription": "Actionspiel in bunten Pixeln: Klötze sammeln, Raumschiff Stück für Stück bauen, Endgegner besiegen. Kostenlose Shareware-Version.",
         "iconUri": "https://raw.githubusercontent.com/page437/webos-apps/main/icons/astrocubrix.png",
         "sourceUrl": "https://github.com/page437/webos-apps",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/page437/webos-apps/releases/download/astrocubrix-0.9.9/io.github.page437.astrocubrix_0.9.9_all.ipk",
+        "ipkUrl": "https://github.com/page437/webos-apps/releases/download/astrocubrix-0.9.10/io.github.page437.astrocubrix_0.9.10_all.ipk",
         "ipkHash": {
-          "sha256": "9fe5b9cb84c89e57804efdb2e8537af8e18a0a40628f96b63e7ba38517ae439f"
+          "sha256": "631a58539b1737b154f2763593d90b417cd128061413d2aeb165c1b4e9c885bd"
         },
-        "ipkSize": 203166
+        "ipkSize": 208268
       }
     },
     {
